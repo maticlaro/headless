@@ -1,0 +1,15 @@
+21:51:55 [vite] connected.
+21:51:56 [types] Generated 0ms
+21:51:56 [vite] connected.
+21:51:56 [vite] Re-optimizing dependencies because vite config has changed
+ astro  v7.0.2 ready in 1063 ms
+┃ Local    http://localhost:4321/
+┃ Network  use --host to expose
+21:51:56 watching for file changes...
+21:51:59 [200] / 97ms
+21:53:12 [200] / 68ms
+21:53:12 [200] / 44ms
+21:53:41 [200] / 190ms
+21:53:45 [200] /blog/hello-world/ 38ms
+21:58:09 [200] / 243ms
+21:58:09 [200] /blog/hello-world/ 490ms
